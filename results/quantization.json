@@ -1,0 +1,174 @@
+{
+ "parameters": 15735168,
+ "outliers": {
+  "attention.qkv": 3.6211303770542145,
+  "attention.out": 1.8789055943489075,
+  "ffn.gate": 2.2334019541740417,
+  "ffn.up": 2.2334019541740417,
+  "ffn.down": 8.691073924303055
+ },
+ "rows": {
+  "32-bit floats": {
+   "bits_per_parameter": 32.0,
+   "seconds": 0.008120059967041016,
+   "loss": 1.4972537803649901,
+   "perplexity": 4.469398252182661,
+   "kl": 0.0,
+   "agreement": 1.0
+  },
+  "16-bit floats (bfloat16)": {
+   "bits_per_parameter": 16.0,
+   "seconds": 0.02510809898376465,
+   "loss": 1.4972808074951172,
+   "perplexity": 4.469519048823199,
+   "kl": 9.248877031495795e-06,
+   "agreement": 0.998681640625
+  },
+  "8-bit, one scale per matrix": {
+   "bits_per_parameter": 8.007524546290195,
+   "seconds": 16.476582050323486,
+   "loss": 1.4975451612472535,
+   "perplexity": 4.470700739139253,
+   "kl": 0.0003615128085948527,
+   "agreement": 0.990224609375,
+   "file_megabytes": 15.823401
+  },
+  "8-bit, one scale per row": {
+   "bits_per_parameter": 8.039762142990783,
+   "seconds": 16.339316844940186,
+   "loss": 1.497297215461731,
+   "perplexity": 4.46959238514418,
+   "kl": 8.489187632221729e-05,
+   "agreement": 0.994970703125,
+   "file_megabytes": 15.886825
+  },
+  "4-bit, one scale per row": {
+   "bits_per_parameter": 4.449325231227274,
+   "seconds": 16.332855939865112,
+   "loss": 1.5085836505889894,
+   "perplexity": 4.520323900091395,
+   "kl": 0.01176665622740984,
+   "agreement": 0.94576171875,
+   "file_megabytes": 8.808937
+  },
+  "4-bit, groups of 128, round to nearest": {
+   "bits_per_parameter": 4.549544053168037,
+   "seconds": 17.111686944961548,
+   "loss": 1.505079927444458,
+   "perplexity": 4.5045136501651415,
+   "kl": 0.008685337230563164,
+   "agreement": 0.952333984375,
+   "file_megabytes": 9.045481
+  },
+  "4-bit, groups of 128, AWQ": {
+   "bits_per_parameter": 4.549544053168037,
+   "seconds": 32.21001315116882,
+   "loss": 1.5047711849212646,
+   "perplexity": 4.50312312992244,
+   "kl": 0.008247059918940067,
+   "agreement": 0.954462890625,
+   "file_megabytes": 9.098649,
+   "alpha": 0.26625000000000004
+  },
+  "4-bit, groups of 128, GPTQ": {
+   "bits_per_parameter": 4.549544053168037,
+   "seconds": 25.470176935195923,
+   "loss": 1.5029515838623047,
+   "perplexity": 4.494936692590365,
+   "kl": 0.005329738594591618,
+   "agreement": 0.96322265625,
+   "file_megabytes": 9.045481
+  },
+  "3-bit, groups of 128, round to nearest": {
+   "bits_per_parameter": 3.6428891003896493,
+   "seconds": 17.14396905899048,
+   "loss": 1.5365223741531373,
+   "perplexity": 4.648396745128965,
+   "kl": 0.04095615983009338,
+   "agreement": 0.90140625,
+   "file_megabytes": 7.275945
+  },
+  "3-bit, groups of 128, AWQ": {
+   "bits_per_parameter": 3.6428891003896493,
+   "seconds": 30.11598801612854,
+   "loss": 1.5358773517608642,
+   "perplexity": 4.645399391924077,
+   "kl": 0.03909558594226837,
+   "agreement": 0.904541015625,
+   "file_megabytes": 7.329113,
+   "alpha": 0.28
+  },
+  "3-bit, groups of 128, GPTQ": {
+   "bits_per_parameter": 3.6428891003896493,
+   "seconds": 21.08837604522705,
+   "loss": 1.5221881771087646,
+   "perplexity": 4.5822409878180155,
+   "kl": 0.02522918678820133,
+   "agreement": 0.923056640625,
+   "file_megabytes": 7.275945
+  },
+  "3-bit, groups of 128, GPTQ, largest inputs first": {
+   "bits_per_parameter": 3.6428891003896493,
+   "seconds": 21.089145183563232,
+   "loss": 1.5209792280197143,
+   "perplexity": 4.576704639006218,
+   "kl": 0.024239045828580857,
+   "agreement": 0.924423828125,
+   "file_megabytes": 7.275945
+  },
+  "2-bit, groups of 64, round to nearest": {
+   "bits_per_parameter": 2.8627441410221994,
+   "seconds": 16.619341135025024,
+   "loss": 1.7488324117660523,
+   "perplexity": 5.747887590620394,
+   "kl": 0.25138648867607116,
+   "agreement": 0.76759765625,
+   "file_megabytes": 5.838249
+  },
+  "2-bit, groups of 64, GPTQ": {
+   "bits_per_parameter": 2.8627441410221994,
+   "seconds": 21.06133794784546,
+   "loss": 1.6476755237579346,
+   "perplexity": 5.194890382535546,
+   "kl": 0.15026557505130766,
+   "agreement": 0.820830078125,
+   "file_megabytes": 5.838249
+  },
+  "8-bit weights and activations, one scale per tensor": {
+   "bits_per_parameter": 8.039762142990783,
+   "seconds": 17.824554204940796,
+   "loss": 1.5337269830703735,
+   "perplexity": 4.635420803184412,
+   "kl": 0.03449855238199234,
+   "agreement": 0.90982421875,
+   "file_megabytes": 15.886825
+  },
+  "8-bit weights and activations, SmoothQuant": {
+   "bits_per_parameter": 8.039762142990783,
+   "seconds": 18.296583890914917,
+   "loss": 1.5070744371414184,
+   "perplexity": 4.513506911913051,
+   "kl": 0.009281416051089763,
+   "agreement": 0.952392578125,
+   "file_megabytes": 15.939993
+  },
+  "8-bit weights and activations, scale per token": {
+   "bits_per_parameter": 8.039762142990783,
+   "seconds": 17.987071990966797,
+   "loss": 1.4978038549423218,
+   "perplexity": 4.47185743084098,
+   "kl": 0.0005704053770750761,
+   "agreement": 0.987822265625,
+   "file_megabytes": 15.886825
+  },
+  "8-bit weights, 4-bit activations, scale per token": {
+   "bits_per_parameter": 8.039762142990783,
+   "seconds": 18.41462993621826,
+   "loss": 1.6008183574676513,
+   "perplexity": 4.957087434464717,
+   "kl": 0.10476881444454193,
+   "agreement": 0.8454296875,
+   "file_megabytes": 15.886825
+  }
+ }
+}
