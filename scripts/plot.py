@@ -80,7 +80,7 @@ def main():
         axis.grid(alpha=0.25)
         axis.spines[["top", "right"]].set_visible(False)
     arguments.out.parent.mkdir(exist_ok=True)
-    figure.savefig(arguments.out, dpi=125)
+    figure.savefig(arguments.out, dpi=125, metadata={"Software": None})
 
 
 if __name__ == "__main__":
